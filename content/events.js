@@ -101,5 +101,16 @@ window.COMMON_STEPS_EVENTS = [
     note: "An evening of tango: classic tango music in the Nook and Upstairs, dancing upstairs, and tango-themed drinks. 21+.",
     recapLink: "https://www.upstairsatbow.com/public-events/milonga-clandestina-an-evening-of-tango",
     recapLabel: "Event page at Upstairs at Bow"
+  },
+  {
+    title: "Tango at the Dorchester Food Co-op's 3rd Birthday",
+    date: "2026-10-23",
+    start: "6:00pm",
+    end: "7:30pm",
+    venue: "Dorchester Food Co-op, 191 Bowdoin St",
+    area: "Dorchester, Boston",
+    note: "A free tango class with the Dorchester Food Co-op, held outside on the right side of the co-op.",
+    recapLink: "https://luma.com/diqla48j",
+    recapLabel: "Event page on Luma"
   }
 ];
