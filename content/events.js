@@ -38,9 +38,9 @@ window.COMMON_STEPS_EVENTS = [
     venue: "Lou's, 13 Brattle St",
     area: "Harvard Square, Cambridge",
     note: "A beginner tango lesson, then social dancing. No partner needed.",
-    link: "https://www.wearelous.com/lous-live/tango-night",
+    link: "https://www.wearelous.com/lous-live/tango-night-dec",
     linkLabel: "Event page at Lou's",
-    recapLink: "https://www.wearelous.com/lous-live/tango-night",
+    recapLink: "https://www.wearelous.com/lous-live/tango-night-dec",
     recapLabel: "Event page at Lou's"
   },
   {
