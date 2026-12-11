@@ -287,6 +287,12 @@
     link.textContent = address;
     link.href = "mailto:" + address;
 
+    var volunteerLink = document.getElementById("volunteer-email");
+    if (volunteerLink) {
+      volunteerLink.textContent = address;
+      volunteerLink.href = "mailto:" + address + "?subject=" + encodeURIComponent("Volunteering at Tango al Fresco");
+    }
+
     if (!button) return;
     button.addEventListener("click", function () {
       function selectAddress() {

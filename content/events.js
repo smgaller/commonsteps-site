@@ -68,7 +68,20 @@ window.COMMON_STEPS_EVENTS = [
     recapLabel: "Listing on The Boston Calendar"
   },
   {
-    title: "Milonga Al Fresco",
+    title: "Tango al Fresco",
+    date: "2027-05-07",
+    until: "2027-09-24",
+    start: "5:30pm",
+    end: "8:30pm",
+    when: "Every Friday, 5:30 to 8:30 pm, May to September",
+    venue: "Kendall Urban Park Roof Garden, 325 Main St",
+    area: "Kendall Square, Cambridge",
+    note: "Free outdoor tango with a free beginner lesson at 6:30. Rain or shine: if it rains, we move next door to the lobby at 355 Main St.",
+    link: "https://maps.app.goo.gl/fqdfEa4eacBpEY6u9",
+    linkLabel: "Map and directions"
+  },
+  {
+    title: "Tango al Fresco",
     date: "2026-06-01",
     until: "2026-09-30",
     start: "5:30pm",

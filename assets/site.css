@@ -430,3 +430,5 @@ cite { font-style: italic; }
 /* Past events: only the most recent show until "Show more" is pressed. */
 .past-more-line { margin-top: -1.25rem; }
 .events > .event[hidden] + .event:not([hidden]) { border-top: 1px solid var(--line); }
+
+.getting-there { max-width: 36em; }
