@@ -81,6 +81,28 @@ window.COMMON_STEPS_EVENTS = [
     linkLabel: "Map and directions"
   },
   {
+    title: "Pulso: Live!",
+    date: "2026-01-28",
+    start: "7:00pm",
+    end: "11:00pm",
+    venue: "Sala de Puerto Rico, MIT Stratton Student Center",
+    area: "Cambridge",
+    note: "An alternative tango milonga with live music from Colombian artist Manuela Sánchez Goubert, DJ Fidan spinning traditional, modern, and alternative tango, and Venezuelan empanadas.",
+    recapLink: "https://calendar.mit.edu/event/pulso-an-alternative-tango-event-mit-jan2026",
+    recapLabel: "Event page on the MIT calendar"
+  },
+  {
+    title: "Pulso: Holiday Edition",
+    date: "2025-12-18",
+    start: "7:00pm",
+    end: "11:00pm",
+    venue: "Room 401, MIT Stratton Student Center",
+    area: "Cambridge",
+    note: "A holiday milonga with DJ Fidan playing mostly alternative tandas, plus latkes, babka, rugelach, and cider.",
+    recapLink: "https://calendar.mit.edu/event/pulso-an-alternative-tango-event-holiday-edition-2025",
+    recapLabel: "Event page on the MIT calendar"
+  },
+  {
     title: "Tango al Fresco",
     date: "2026-06-01",
     until: "2026-09-30",
