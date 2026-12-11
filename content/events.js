@@ -86,12 +86,23 @@ window.COMMON_STEPS_EVENTS = [
     until: "2026-09-30",
     start: "5:30pm",
     end: "8:30pm",
-    when: "Every Friday evening, all summer",
+    when: "Every Friday, 5:30 to 8:30 pm",
     venue: "Kendall Urban Park Roof Garden",
     area: "Kendall Square, Cambridge",
     note: "Free outdoor tango with a free beginner lesson. Our second summer season.",
     recapLink: "https://calendar.mit.edu/event/free-outdoor-tango-kendall-urban-park-roof-garden",
     recapLabel: "Event page on the MIT calendar"
+  },
+  {
+    title: "Tango al Fresco",
+    date: "2025-06-01",
+    until: "2025-09-30",
+    start: "5:00pm",
+    end: "7:30pm",
+    when: "Every Friday, 5:00 to 7:30 pm",
+    venue: "Kendall Urban Park Roof Garden",
+    area: "Kendall Square, Cambridge",
+    note: "Free outdoor tango with a free beginner lesson. Our first summer season."
   },
   {
     title: "Desde El Amor, Tango",
