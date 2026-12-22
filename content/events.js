@@ -20,11 +20,11 @@ window.COMMON_STEPS_EVENTS = [
   {
     title: "Tango Night at Lou's",
     date: "2027-01-20",
-    start: "7:00pm",
+    start: "6:00pm",
     end: "11:00pm",
     venue: "Lou's, 13 Brattle St",
     area: "Harvard Square, Cambridge",
-    note: "A beginner tango lesson at 7, then social dancing to music from DJ Facha. No partner or experience needed. $20 with the lesson, $15 for social dancing only.",
+    note: "Two beginner tango lessons, at 6 and 7 pm (the 7 pm lesson is sold out), then social dancing from 8 pm to music from DJ Facha. No partner or experience needed. $20 with a lesson, $15 for social dancing only.",
     link: "https://www.eventbrite.com/e/january-tango-night-lous-in-harvard-square-tickets-2007023596605",
     linkLabel: "Tickets on Eventbrite",
     recapLink: "https://www.eventbrite.com/e/january-tango-night-lous-in-harvard-square-tickets-2007023596605",
