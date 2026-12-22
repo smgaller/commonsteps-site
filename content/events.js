@@ -17,6 +17,19 @@
 //   recapLabel  Optional text for that link (defaults to "Photos and recap")
 
 window.COMMON_STEPS_EVENTS = [
+  {
+    title: "Tango Night at Lou's",
+    date: "2027-01-20",
+    start: "7:00pm",
+    end: "11:00pm",
+    venue: "Lou's, 13 Brattle St",
+    area: "Harvard Square, Cambridge",
+    note: "A beginner tango lesson at 7, then social dancing to music from DJ Facha. No partner or experience needed. $20 with the lesson, $15 for social dancing only.",
+    link: "https://www.eventbrite.com/e/january-tango-night-lous-in-harvard-square-tickets-2007023596605",
+    linkLabel: "Tickets on Eventbrite",
+    recapLink: "https://www.eventbrite.com/e/january-tango-night-lous-in-harvard-square-tickets-2007023596605",
+    recapLabel: "Event page on Eventbrite"
+  },
     {
     title: "Free Argentine Tango Class @ Harvard KiOSK",
     date: "2026-12-19",
