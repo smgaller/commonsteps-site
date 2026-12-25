@@ -24,7 +24,7 @@ window.COMMON_STEPS_EVENTS = [
     when: "Four Thursdays: Jan 7, 21 and 28, 7:00 to 8:30 pm at Mango Studio; Jan 14, 6:30 to 8:00 pm at Upstairs at Bow",
     venue: "Mango Studio, 112 Bishop Allen Dr, Central Square, Cambridge, and Upstairs at Bow, 1 Bow Market Way, Union Square, Somerville",
     area: "",
-    note: "A four-week series for people new to tango who want to improve fast. No dance experience needed. Each 90-minute class is followed by 30 minutes for questions, practice and socializing, and the cohort visits a milonga together. Capped at about 10 couples. Taught by Paloma Rodríguez and Roger Wood, with Sam Galler and guest instructors. $120 for an individual, $220 for a couple; your place is confirmed once you register and pay.",
+    note: "A four-week series for people new to tango who want to improve fast. No dance experience needed. Each 90-minute class is followed by 30 minutes for questions, practice and socializing, and the cohort visits a milonga together. Capped at 10 couples. Taught by Paloma Rodríguez and Roger Wood, with Sam Galler and guest instructors. $120 for an individual, $220 for a couple; your place is confirmed once you register and pay.",
     link: "https://forms.gle/NB1NnyXvQUhLTi2V9",
     linkLabel: "Register",
     recapLink: "",
