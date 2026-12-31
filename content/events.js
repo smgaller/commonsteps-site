@@ -18,7 +18,7 @@
 
 window.COMMON_STEPS_EVENTS = [
   {
-    title: "The Tango Experience: Beginner Series",
+    title: "The Tango Experience: Beginner Series [SOLD OUT]",
     date: "2027-01-07",
     until: "2027-01-28",
     when: "Four Thursdays: Jan 7, 21 and 28, 7:00 to 8:30 pm at Mango Studio; Jan 14, 6:30 to 8:00 pm at Upstairs at Bow",
@@ -70,7 +70,7 @@ window.COMMON_STEPS_EVENTS = [
     recapLabel: "Event page at Lou's"
   },
   {
-    title: "Tango Night at Lou's",
+    title: "Tango Night at Lou's [SOLD OUT]",
     date: "2026-11-18",
     start: "7:00pm",
     end: "11:00pm",
@@ -81,6 +81,28 @@ window.COMMON_STEPS_EVENTS = [
     linkLabel: "",
     recapLink: "https://www.wearelous.com/lous-live/tango-night",
     recapLabel: "Event page at Lou's"
+  },
+  {
+    title: "Milonga Clandestina [SOLD OUT]",
+    date: "2026-11-12",
+    start: "7:00pm",
+    end: "11:00pm",
+    venue: "Nook and Upstairs at Bow, 1 Bow Market Way",
+    area: "Bow Market, Somerville",
+    note: "An evening of tango: classic tango music in the Nook and Upstairs, dancing upstairs, and tango-themed drinks. 21+.",
+    recapLink: "https://www.upstairsatbow.com/public-events/milonga-clandestina-an-evening-of-tango",
+    recapLabel: "Event page at Upstairs at Bow"
+  },
+  {
+    title: "Tango at the Dorchester Food Co-op's 3rd Birthday",
+    date: "2026-10-23",
+    start: "6:00pm",
+    end: "7:30pm",
+    venue: "Dorchester Food Co-op, 191 Bowdoin St",
+    area: "Dorchester, Boston",
+    note: "A free tango class with the Dorchester Food Co-op, held outside on the right side of the co-op.",
+    recapLink: "https://luma.com/diqla48j",
+    recapLabel: "Event page on Luma"
   },
   {
     title: "Halloween Pulso Milonga",
@@ -118,7 +140,7 @@ window.COMMON_STEPS_EVENTS = [
     recapLabel: "Event page on the MIT calendar"
   },
   {
-    title: "Pulso: Holiday Edition",
+    title: "Pulso: Holiday Edition [SOLD OUT]",
     date: "2025-12-18",
     start: "7:00pm",
     end: "11:00pm",
@@ -142,7 +164,7 @@ window.COMMON_STEPS_EVENTS = [
     recapLabel: "Event page on the MIT calendar"
   },
   {
-    title: "Desde El Amor, Tango",
+    title: "Desde El Amor, Tango [SOLD OUT]",
     date: "2025-11-12",
     start: "7:00pm",
     end: "9:00pm",
@@ -153,25 +175,16 @@ window.COMMON_STEPS_EVENTS = [
     recapLabel: "Event page on the MIT calendar"
   },
   {
-    title: "Milonga Clandestina",
-    date: "2026-11-12",
-    start: "7:00pm",
-    end: "11:00pm",
-    venue: "Nook and Upstairs at Bow, 1 Bow Market Way",
-    area: "Bow Market, Somerville",
-    note: "An evening of tango: classic tango music in the Nook and Upstairs, dancing upstairs, and tango-themed drinks. 21+.",
-    recapLink: "https://www.upstairsatbow.com/public-events/milonga-clandestina-an-evening-of-tango",
-    recapLabel: "Event page at Upstairs at Bow"
-  },
-  {
-    title: "Tango at the Dorchester Food Co-op's 3rd Birthday",
-    date: "2026-10-23",
-    start: "6:00pm",
+    title: "Tango al Fresco",
+    date: "2025-06-01",
+    until: "2025-09-30",
+    start: "5:00pm",
     end: "7:30pm",
-    venue: "Dorchester Food Co-op, 191 Bowdoin St",
-    area: "Dorchester, Boston",
-    note: "A free tango class with the Dorchester Food Co-op, held outside on the right side of the co-op.",
-    recapLink: "https://luma.com/diqla48j",
-    recapLabel: "Event page on Luma"
-  }
+    when: "Every Friday evening, all summer",
+    venue: "Kendall Urban Park Roof Garden",
+    area: "Kendall Square, Cambridge",
+    note: "Free outdoor tango with a free beginner lesson. Our second summer season.",
+    recapLink: "",
+    recapLabel: ""
+  },  
 ];
