@@ -442,3 +442,5 @@ cite { font-style: italic; }
 .legal ul { padding-left: 1.25rem; }
 .legal li + li { margin-top: 0.35rem; }
 .legal-updated { color: var(--muted); font-size: var(--step--1); }
+.legal ol { padding-left: 1.5rem; margin-top: 0.75rem; }
+.legal-notice { border: 2px solid var(--ink); border-radius: 8px; padding: 1rem 1.25rem; }
