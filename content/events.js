@@ -183,7 +183,7 @@ window.COMMON_STEPS_EVENTS = [
     when: "Every Friday evening, all summer",
     venue: "Kendall Urban Park Roof Garden",
     area: "Kendall Square, Cambridge",
-    note: "Free outdoor tango with a free beginner lesson. Our second summer season.",
+    note: "Free outdoor tango with a free beginner lesson. Our first summer season.",
     recapLink: "",
     recapLabel: ""
   },  
